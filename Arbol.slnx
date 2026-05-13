@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Arbol/Arbol.csproj" />
+  <Project Path="Clases/Clases.csproj" />
+</Solution>

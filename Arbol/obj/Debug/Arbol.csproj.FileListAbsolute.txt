@@ -1,0 +1,10 @@
+C:\Users\UCA40403\Downloads\Arbol\Arbol\bin\Debug\Arbol.exe.config
+C:\Users\UCA40403\Downloads\Arbol\Arbol\bin\Debug\Arbol.exe
+C:\Users\UCA40403\Downloads\Arbol\Arbol\bin\Debug\Arbol.pdb
+C:\Users\UCA40403\Downloads\Arbol\Arbol\bin\Debug\Clases.dll
+C:\Users\UCA40403\Downloads\Arbol\Arbol\bin\Debug\Clases.pdb
+C:\Users\UCA40403\Downloads\Arbol\Arbol\obj\Debug\Arbol.csproj.AssemblyReference.cache
+C:\Users\UCA40403\Downloads\Arbol\Arbol\obj\Debug\Arbol.csproj.CoreCompileInputs.cache
+C:\Users\UCA40403\Downloads\Arbol\Arbol\obj\Debug\Arbol.csproj.Up2Date
+C:\Users\UCA40403\Downloads\Arbol\Arbol\obj\Debug\Arbol.exe
+C:\Users\UCA40403\Downloads\Arbol\Arbol\obj\Debug\Arbol.pdb
